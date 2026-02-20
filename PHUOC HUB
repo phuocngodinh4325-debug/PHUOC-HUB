@@ -1,0 +1,134 @@
+local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
+
+local Window = Rayfield:CreateWindow({
+   Name = "Phuoc Hub | Blox Fruit",
+   LoadingTitle = "Loading Hub...",
+   LoadingSubtitle = "by Phuoc",
+   ConfigurationSaving = {
+      Enabled = false
+   }
+})
+
+local Tab = Window:CreateTab("Blox Fruit", 4483362458)
+
+-- =============================
+-- 1
+Tab:CreateButton({
+    Name = "Buff Lucky Random",
+    Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/Ytzeno99/bufflucky/refs/heads/main/LucKyRadomFruit.lua"))()
+    end,
+})
+
+-- 2
+Tab:CreateButton({
+    Name = "Zis Hub",
+    Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/LuaCrack/Zis/refs/heads/main/ZisChuoiEng"))()
+    end,
+})
+
+-- 3
+Tab:CreateButton({
+    Name = "Min v5",
+    Callback = function()
+        loadstring(game:HttpGet("https://github.com/LuaCrack/Min/raw/refs/heads/main/MinVnV5"))()
+    end,
+})
+
+-- 4
+Tab:CreateButton({
+    Name = "Rubu v6 Menu Banana",
+    Callback = function()
+        repeat wait() until game:IsLoaded() and game.Players.LocalPlayer loadstring(game:HttpGet("https://raw.githubusercontent.com/Teddyseetink/RUBU/refs/heads/main/RUBUV6.lua"))()
+    end,
+})
+
+-- 5
+Tab:CreateButton({
+    Name = "Teddy Hub Hop Server",
+    Callback = function()
+        repeat task.wait() until game:IsLoaded() and game:GetService("Players") and game.Players.LocalPlayer and game.Players.LocalPlayer:FindFirstChild("PlayerGui")
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Teddyseetink/Haidepzai/refs/heads/main/TEDDYHUB-FREEMIUM"))()
+    end,
+})
+
+-- 6
+Tab:CreateButton({
+    Name = "OMG HUB",
+    Callback = function()
+        loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/20f318386e3fbf069ee3fa797cfc9f34.lua"))()
+    end,
+})
+
+-- 7
+Tab:CreateButton({
+    Name = "NANA Hub Auto Nhặt Trái",
+    Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/NaNaBF12/ff/refs/heads/main/NaNaHub"))()
+
+---
+_G.MetodeTeleport = "Tween"   -- "Tween" or "Instant"
+_G.Team = "Marine"   -- "Marine" ou "Pirate"
+_G.WebhookURL = "SUA_WEBHOOK_AQUI" 
+_G.AutoRandomFruit = true 
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-NightMystic/Collect-fruits-/refs/heads/main/Hop%20fruit"))()
+    end,
+})
+
+-- 8
+Tab:CreateButton({
+    Name = "Bacon Hub",
+    Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/vinh129150/hack/refs/heads/main/Bloxfruits.lua"))()
+    end,
+})
+
+-- 9
+Tab:CreateButton({
+    Name = "Redz Hub",
+    Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/huy384/redzHub/refs/heads/main/redzHub.lua"))()
+    end,
+})
+
+-- 10
+Tab:CreateButton({
+    Name = "Gravity Hub",
+    Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-GravityHub/BloxFruit/refs/heads/main/Main.lua"))()
+    end,
+})
+
+-- 11
+Tab:CreateButton({
+    Name = "Quantum Onyx",
+    Callback = function()
+        loadstring(game:HttpGet("https://raw.githubusercontent.com/flazhy/QuantumOnyx/refs/heads/main/QuantumOnyx.lua"))()
+    end,
+})
+
+-- 12
+Tab:CreateButton({
+    Name = "Bacon Hop Server",
+    Callback = function()
+         repeat wait() until game:IsLoaded() and game.Players.LocalPlayer 
+ 
+getgenv().team = "Pirates" -- Pirates or Marines
+ 
+loadstring(game:HttpGet("https://raw.githubusercontent.com/vinh129150/hack/refs/heads/main/HopBoss.lua"))()
+    end,
+})
+
+-- 13
+Tab:CreateButton({
+    Name = "Banana Hub Premium Fake",
+    Callback = function()
+         repeat wait() until game:IsLoaded() and game.Players.LocalPlayer
+
+getgenv().Team = "Marines"
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/obiyeueim/vthangsitink/main/BananaHub.lua"))()
+    end,
+})
